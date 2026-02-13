@@ -1,0 +1,25 @@
+{
+  "model_name": "Isolation Forest API Anomaly Detector",
+  "version": "1.0.0",
+  "training_date": "2025-11-22T10:23:09.993795",
+  "dataset": "api_access_behaviour_anomaly.csv",
+  "n_samples_train": 1359,
+  "n_samples_test": 340,
+  "n_features": 7,
+  "feature_names": [
+    "inter_api_access_duration(sec)",
+    "api_access_uniqueness",
+    "sequence_length(count)",
+    "vsession_duration(min)",
+    "num_sessions",
+    "num_users",
+    "num_unique_apis"
+  ],
+  "contamination_rate": 0.3487858719646799,
+  "n_estimators": 100,
+  "test_accuracy": 0.7147058823529412,
+  "test_precision": 0.5948275862068966,
+  "test_recall": 0.5798319327731093,
+  "test_f1": 0.5872340425531914,
+  "sklearn_version": "1.3.0"
+}
